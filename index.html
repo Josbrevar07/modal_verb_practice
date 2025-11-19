@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Modal Verb Quiz</title>
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(135deg, #f9f9f9, #dbe9f4);
+        text-align: center;
+        margin: 0;
+        padding: 40px;
+        color: #333;
+      }
+      h1 {
+        color: #2c3e50;
+        margin-bottom: 20px;
+      }
+      .question {
+        font-size: 1.4em;
+        margin-bottom: 20px;
+      }
+      .blank {
+        border-bottom: 2px dotted #2c3e50;
+        padding: 0 20px;
+        color: #555;
+      }
+      button {
+        margin: 8px;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 8px;
+        background: #3498db;
+        color: white;
+        font-size: 1em;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      button:hover {
+        background: #2980b9;
+        transform: scale(1.05);
+      }
+      .feedback {
+        margin-top: 15px;
+        font-weight: bold;
+        font-size: 1.2em;
+      }
+      .results {
+        margin-top: 30px;
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+      .correct {
+        color: green;
+      }
+      .incorrect {
+        color: red;
+      }
+      footer {
+        margin-top: 50px;
+        padding: 30px;
+        background: #1c1c1c;
+        color: #f5f5f5;
+        text-align: center;
+      }
+      footer p {
+        margin: 8px 0;
+      }
+      .footer-links a {
+        color: #00c4cc;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+      .footer-links a:hover {
+        color: #ffd700;
+        text-decoration: underline;
+      }
+      #adImage {
+        width: 220px;
+        height: auto;
+        margin-top: 20px;
+        transition: opacity 0.5s;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+      .social svg {
+        fill: #ffffff; /* pure white */
+        width: 20px; /* adjust size if needed */
+        height: 20px;
+        margin: 0 8px;
+        transition: 0.3s;
+      }
+
+      .social svg:hover {
+        fill: #ffd700; /* gold hover effect for contrast */
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🌟 Josbrevar07 presents Modal Verb little Practice 🌟</h1>
+    <h2>🎯 Challenge yourself: practice modal verbs in English</h2>
+    <h3>
+      📲 Doubts, problems, or online learning needs — my social networks are
+      open and available to support you, thou may find them below.
+    </h3>
+
+    <div id="quiz"></div>
+    <div id="feedback"></div>
+    <div id="results"></div>
+    <img id="adImage" src="vehiculo_dekra.jpg" alt="Ad Banner" />
+
+    <!-- Josbrevar07 Footer -->
+    <footer>
+      <p><strong>Designed by: Josbrevar07.</strong></p>
+      <div class="social">
+        <a
+          href="https://walink.co/341b8e"
+          target="_blank"
+          title="WhatsApp"
+          aria-label="WhatsApp"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://www.instagram.com/josbrevar07/"
+          target="_blank"
+          title="Instagram"
+          aria-label="Instagram"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://www.facebook.com/josue.brenesvargas"
+          target="_blank"
+          title="Facebook"
+          aria-label="Facebook"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M8 0C3.58 0 0 3.58 0 8c0 3.93 2.86 7.19 6.58 7.88v-5.57H4.69V8h1.89V6.24c0-1.87 1.1-2.89 2.78-2.89.81 0 1.66.15 1.66.15v1.83h-.94c-.93 0-1.22.58-1.22 1.17V8h2.08l-.33 2.31H8.87v5.57C12.14 15.19 16 11.93 16 8c0-4.42-3.58-8-8-8z"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://www.youtube.com/@josbrevar0773"
+          target="_blank"
+          title="YouTube"
+          aria-label="YouTube"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://josbrevar07.github.io/blog_del_profe_josue_2.0/"
+          target="_blank"
+          title="Blog del Profe Josué"
+          aria-label="Blog"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            viewBox="0 0 16 16"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M16 8a8 8 0 0 1-7.022 7.94l1.902-7.098a3 3 0 0 0 .05-1.492A3 3 0 0 0 10.237 6h5.511A8 8 0 0 1 16 8M0 8a8 8 0 0 0 7.927 8l1.426-5.321a3 3 0 0 1-.723.255 3 3 0 0 1-1.743-.147 3 3 0 0 1-1.043-.7L.633 4.876A8 8 0 0 0 0 8m5.004-.167L1.108 3.936A8.003 8.003 0 0 1 15.418 5H8.066a3 3 0 0 0-1.252.243 2.99 2.99 0 0 0-1.81 2.59M8 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4"
+            />
+          </svg>
+        </a>
+      </div>
+      <p>©2025. Copyright. All rights reserved.</p>
+      <p>
+        Ejercicio en línea creado y diseñado en, Santiago de Puriscal, San José,
+        Costa Rica.
+      </p>
+      <div class="footer-links">
+        <p>
+          <a href="https://clases-de-manejo-personalizadas.com/" target="_blank"
+            >🚗 Clases de manejo personalizadas, página web</a
+          >
+        </p>
+        <p>
+          <a
+            href="https://josbrevar07.github.io/servicio_de_impresiones/"
+            target="_blank"
+            >🖨️ Servicio de impresiones con entrega a domicilio, página web</a
+          >
+        </p>
+        <p>
+          <a
+            href="https://josbrevar07.github.io/learning_any_language/"
+            target="_blank"
+            >📚 Learning Any Language, página web</a
+          >
+        </p>
+        <p>
+          <a href="https://www.ivettenutricionista.com/" target="_blank"
+            >🥗 Consultorio de Nutrición, página web</a
+          >
+        </p>
+        <p>
+          <a
+            href="https://josbrevar07.github.io/conciencia_salud_mental/"
+            target="_blank"
+            >🤝 Concientización sobre salud mental, página web</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const exercises = [
+        {
+          sentence:
+            "You <span class='blank'></span> wear a helmet when riding a bike.",
+          answer: "should",
+        },
+        {
+          sentence:
+            "I <span class='blank'></span> play the guitar when I was younger.",
+          answer: "could",
+        },
+        {
+          sentence:
+            "We <span class='blank'></span> finish the project tomorrow.",
+          answer: "will",
+        },
+        {
+          sentence:
+            "She <span class='blank'></span> be at the library right now.",
+          answer: "might",
+        },
+        {
+          sentence:
+            "He <span class='blank'></span> speak three languages fluently.",
+          answer: "can",
+        },
+        {
+          sentence: "They <span class='blank'></span> arrive any minute now.",
+          answer: "must",
+        },
+        {
+          sentence: "He <span class='blank'></span> obey the orders.",
+          answer: "must",
+        },
+        {
+          sentence:
+            "I <span class='blank'></span> wear a helmet when I am riding a motorbike.",
+          answer: "must",
+        },
+        {
+          sentence: "<span class='blank'></span> the force be with you.",
+          answer: "may",
+        },
+        {
+          sentence: "<span class='blank'></span> you invite me?",
+          answer: "would",
+        },
+      ];
+
+      const allModals = [
+        "can",
+        "could",
+        "may",
+        "might",
+        "must",
+        "should",
+        "will",
+        "would",
+      ];
+      const shuffled = exercises.sort(() => Math.random() - 0.5);
+      let current = 0;
+      let results = [];
+      let score = 0;
+
+      function speak(text) {
+        const utterance = new SpeechSynthesisUtterance(
+          text.replace(/<[^>]*>/g, "")
+        );
+        utterance.lang = "en-US";
+        speechSynthesis.speak(utterance);
+      }
+
+      function getOptions(correct) {
+        let options = [correct];
+        let distractors = allModals.filter((m) => m !== correct);
+        distractors.sort(() => Math.random() - 0.5);
+        options = options.concat(distractors.slice(0, 3));
+        return options.sort(() => Math.random() - 0.5);
+      }
+
+      function loadQuestion() {
+        if (current < shuffled.length) {
+          const q = shuffled[current];
+          document.getElementById(
+            "quiz"
+          ).innerHTML = `<div class="question">${q.sentence}</div>`;
+          speak(q.sentence);
+          const optionsDiv = document.createElement("div");
+          getOptions(q.answer).forEach((modal) => {
+            const btn = document.createElement("button");
+            btn.textContent = modal;
+            btn.onclick = () => checkAnswer(modal);
+            optionsDiv.appendChild(btn);
+          });
+          document.getElementById("quiz").appendChild(optionsDiv);
+          document.getElementById("feedback").textContent = "";
+        } else {
+          showResults();
+        }
+      }
+
+      function checkAnswer(choice) {
+        const q = shuffled[current];
+        const isCorrect = choice === q.answer;
+        if (isCorrect) score++;
+        results.push({
+          sentence: q.sentence,
+          chosen: choice,
+          correct: q.answer,
+          isCorrect,
+        });
+        document.getElementById("feedback").textContent = isCorrect
+          ? "✅ Correct! Great job 🎉"
+          : "❌ Incorrect! Keep trying 💪";
+        current++;
+        setTimeout(loadQuestion, 1200);
+      }
+
+      function showResults() {
+        document.getElementById("quiz").innerHTML = "";
+        document.getElementById("feedback").textContent = "";
+        const resultsDiv = document.getElementById("results");
+        const percentage = Math.round((score / shuffled.length) * 100);
+        resultsDiv.innerHTML = `<h2>Results</h2><p>Score: ${score}/${shuffled.length} (${percentage}%)</p>`;
+        results.forEach((r) => {
+          const p = document.createElement("p");
+          p.innerHTML = `${r.sentence.replace(
+            "<span class='blank'></span>",
+            "<b>" + r.chosen + "</b>"
+          )} → 
+          ${
+            r.isCorrect
+              ? "<span class='correct'>Correct</span>"
+              : "<span class='incorrect'>Incorrect (Answer: " +
+                r.correct +
+                ")</span>"
+          }`;
+          resultsDiv.appendChild(p);
+        });
+      }
+
+      // Rotating ads
+      const adImages = [
+        "vehiculo_dekra.jpg",
+        "clases_manejo.jpg",
+        "Espanol.jpg",
+        "impresiones.jpg",
+        "LAL.jpg",
+        "sabe_ingles.jpg",
+        "necesita_pagina_web.png",
+        "ejercicios_interactivos.png",
+        "curriculo.jpg",
+      ];
+      let adIndex = 0;
+      function rotateAdImages() {
+        const adImg = document.getElementById("adImage");
+        adImg.style.opacity = 0;
+        setTimeout(() => {
+          adImg.src = adImages[adIndex];
+          adImg.style.opacity = 1;
+          adIndex = (adIndex + 1) % adImages.length;
+        }, 500);
+      }
+      setInterval(rotateAdImages, 6000);
+
+      loadQuestion();
+    </script>
+  </body>
+</html>
